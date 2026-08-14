@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cozy Blend Café — Where Comfort Meets Flavor</title>
+  <meta name="description" content="Cozy Blend Café is a warm neighborhood coffee shop offering artisan espresso blends, loose-leaf teas, fresh baked pastries, and a cozy community hub.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+  <!-- Top Announcement Strip -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div>
+        <span class="status-dot"></span> 
+        <strong>Open Today:</strong> 7:00 AM – 8:00 PM &nbsp;|&nbsp; 📍 142 Maplewood Ave, Artisan District
+      </div>
+      <div style="display: flex; gap: 1.5rem;">
+        <span>📞 (555) 382-2699</span>
+        <span>☕ Free High-Speed Wi-Fi & Patio</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" id="nav-brand-logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+          <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+          <line x1="6" y1="1" x2="6" y2="4"></line>
+          <line x1="10" y1="1" x2="10" y2="4"></line>
+          <line x1="14" y1="1" x2="14" y2="4"></line>
+        </svg>
+        <span>Cozy Blend</span>
+      </a>
+
+      <div class="nav-links-wrapper">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about">About Us</a></li>
+          <li><a href="#menu" class="nav-link" id="nav-menu">Menu</a></li>
+          <li><a href="#order" class="nav-link" id="nav-order">Order & Reserve</a></li>
+          <li><a href="#events" class="nav-link" id="nav-events">Events</a></li>
+          <li><a href="#gallery" class="nav-link" id="nav-gallery">Gallery</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions-mobile">
+          <a href="#order" class="btn btn-primary btn-sm">Reserve Table</a>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#menu" class="btn btn-secondary btn-sm">View Menu</a>
+        <a href="#order" class="btn btn-primary btn-sm">Order Online</a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle navigation menu" id="hamburger-toggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1600&q=80" alt="Steaming cup of coffee on rustic wooden background">
+    </div>
+    <div class="hero-overlay"></div>
+    
+    <div class="container">
+      <div class="hero-content reveal-on-scroll">
+        <div class="hero-tagline">“Where comfort meets flavor”</div>
+        <h1 class="hero-title">Handcrafted Coffee & Cozy Community Vibes</h1>
+        <p class="hero-description">
+          Step out of the rush and into warmth. We brew micro-batch organic roast coffee, 
+          whisk ceremonial matcha, and bake fresh cinnamon butter croissants every single morning.
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary btn-lg" id="hero-cta-menu">Explore Our Menu</a>
+          <a href="#order" class="btn btn-light btn-lg" id="hero-cta-order">Order Your Blend</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT US SECTION -->
+  <section id="about" class="about section-padding">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal-on-scroll">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Cozy Blend Café interior with warm wood and bookshelves">
+          <div class="about-badge-floating">
+            <h4>100% Organic</h4>
+            <p>Locally Roasted & Ethically Sourced</p>
+          </div>
+        </div>
+
+        <div class="about-text reveal-on-scroll">
+          <span class="section-tagline">Our Story & Mission</span>
+          <h2 class="section-title">Started as a Small Corner Hub, Built on Community</h2>
+          <p style="color: var(--color-text-muted); margin-bottom: 1.25rem; font-size: 1.05rem;">
+            Cozy Blend Café began with a simple dream in 2018: creating a neighborhood living room where anyone can find a quiet corner with a warm cup of coffee, acoustic background tunes, and friendly faces.
+          </p>
+          <p style="color: var(--color-text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+            Every morning, our roasters slow-tumble single-origin beans sourced directly from family farms, pairing them with homemade syrups and fresh pastries made from scratch.
+          </p>
+
+          <div class="mission-box">
+            <h4>🌿 Our Cozy Promise</h4>
+            <p style="font-size: 0.95rem; color: var(--color-text-main);">
+              Blending rich local flavors with sustainable practices, warm smiles, and an inviting atmosphere where you always feel right at home.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team Showcase -->
+      <div class="team-section reveal-on-scroll">
+        <div class="text-center" style="margin-bottom: 2rem;">
+          <span class="section-tagline">Meet The Team</span>
+          <h3 style="font-family: var(--font-heading); font-size: 2rem; color: var(--color-espresso-dark);">The Craftsmen Behind Your Cup</h3>
+        </div>
+
+        <div class="team-grid">
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Julian Rivers" class="team-avatar">
+            <h4 class="team-name">Julian Rivers</h4>
+            <div class="team-role">Head Roaster & Co-Founder</div>
+            <p style="font-size: 0.875rem; color: var(--color-text-muted);">
+              "Coffee isn't just a drink — it's the morning ritual that connects our entire neighborhood."
+            </p>
+          </div>
+
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Maya Lin" class="team-avatar">
+            <h4 class="team-name">Maya Lin</h4>
+            <div class="team-role">Lead Barista & Latte Artist</div>
+            <p style="font-size: 0.875rem; color: var(--color-text-muted);">
+              "Pouring the perfect tulip in steamed milk is my daily gift of joy to every customer."
+            </p>
+          </div>
+
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=400&q=80" alt="Chef Mateo Garcia" class="team-avatar">
+            <h4 class="team-name">Mateo Garcia</h4>
+            <div class="team-role">Head Pastry Chef</div>
+            <p style="font-size: 0.875rem; color: var(--color-text-muted);">
+              "Baking butter croissants fresh at 5:00 AM fills the café with the aroma of true comfort."
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MENU SECTION -->
+  <section id="menu" class="menu-section section-padding">
+    <div class="container">
+      <div class="text-center reveal-on-scroll">
+        <span class="section-tagline">Taste The Quality</span>
+        <h2 class="section-title">Our Handcrafted Menu</h2>
+        <p class="section-subtitle">
+          From signature espresso roasts and organic herbal teas to warm baked goods and seasonal specialties.
+        </p>
+      </div>
+
+      <!-- Signature Drink Banner -->
+      <div class="signature-banner reveal-on-scroll">
+        <div class="signature-info">
+          <span class="badge badge-signature" style="margin-bottom: 1rem;">🌟 Signature Creation</span>
+          <h3>Cozy Caramel Latte</h3>
+          <p>
+            Double shot of our dark roasted espresso, steamed creamy oat milk, infused with house-cooked vanilla bean syrup and topped with a warm salted butterscotch caramel drizzle.
+          </p>
+          <div style="display: flex; align-items: center; gap: 1.5rem;">
+            <span class="signature-price">$5.75</span>
+            <button class="btn btn-primary" onclick="quickViewItem(1)">Order Signature Latte</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="Cozy Caramel Latte" class="signature-img">
+        </div>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-categories reveal-on-scroll">
+        <button class="category-tab active" data-filter="all">All Items</button>
+        <button class="category-tab" data-filter="coffee">☕ Coffee Blends</button>
+        <button class="category-tab" data-filter="tea">🍵 Teas & Infusions</button>
+        <button class="category-tab" data-filter="pastries">🥐 Bakery Pastries</button>
+        <button class="category-tab" data-filter="seasonal">🍂 Seasonal Specials</button>
+      </div>
+
+      <!-- Menu Items Grid -->
+      <div id="menu-items-grid" class="menu-grid">
+        <!-- Rendered via js/menu.js -->
+      </div>
+
+      <div class="download-menu-bar reveal-on-scroll">
+        <h4 style="font-family: var(--font-heading); color: var(--color-espresso-dark); font-size: 1.3rem; margin-bottom: 0.5rem;">
+          Need a printable menu or catering list?
+        </h4>
+        <p style="color: var(--color-text-muted); margin-bottom: 1.25rem;">
+          Download our complete digital menu PDF including dietary allergens and nutritional details.
+        </p>
+        <a href="#" class="btn btn-secondary" id="download-menu-btn">📄 Download Full Menu (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ORDER ONLINE & RESERVATIONS SECTION -->
+  <section id="order" class="order-reservations section-padding">
+    <div class="container">
+      <div class="text-center reveal-on-scroll">
+        <span class="section-tagline">Convenience & Hospitality</span>
+        <h2 class="section-title">Order Online & Table Reservations</h2>
+        <p class="section-subtitle">
+          Skip the line with quick pickup, request local delivery, or reserve a cozy table for your next coffee date or gathering.
+        </p>
+      </div>
+
+      <div class="order-res-grid">
+        <!-- Form 1: Online Order -->
+        <div class="form-box reveal-on-scroll">
+          <h3 class="form-box-title">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-caramel-accent)" stroke-width="2">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            Quick Order Ahead
+          </h3>
+
+          <div class="tab-switch" id="order-type-switch">
+            <button class="tab-switch-btn active" data-mode="pickup">🏬 In-Store Pickup</button>
+            <button class="tab-switch-btn" data-mode="delivery">🛵 Local Delivery</button>
+          </div>
+
+          <form id="online-order-form">
+            <input type="hidden" id="order-type-input" value="pickup">
+            
+            <div class="form-group">
+              <label class="form-label" for="order-name">Your Full Name</label>
+              <input type="text" id="order-name" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="order-drink-select">Select Drink or Pastry</label>
+              <select id="order-drink-select" class="form-control" required>
+                <option value="Cozy Caramel Latte ($5.75)">Cozy Caramel Latte — $5.75</option>
+                <option value="Honey Roasted Cold Brew ($5.25)">Honey Roasted Cold Brew — $5.25</option>
+                <option value="Chai Spice Botanical Tea ($4.50)">Chai Spice Botanical Tea — $4.50</option>
+                <option value="Warm Almond Cinnamon Croissant ($4.25)">Warm Almond Croissant — $4.25</option>
+                <option value="Autumn Harvest Spice Blend ($6.25)">Autumn Harvest Spice — $6.25</option>
+              </select>
+            </div>
+
+            <div class="form-group" id="delivery-address-group" style="display: none;">
+              <label class="form-label" for="order-address">Delivery Street Address</label>
+              <input type="text" id="order-address" class="form-control" placeholder="Enter your full street address">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="order-time">Preferred Pickup / Delivery Time</label>
+              <input type="time" id="order-time" class="form-control" value="10:30" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Place Express Order</button>
+          </form>
+
+          <div class="delivery-apps">
+            <p>Or order directly through our delivery app partners:</p>
+            <div class="partner-badges">
+              <span class="partner-badge">DoorDash</span>
+              <span class="partner-badge">UberEats</span>
+              <span class="partner-badge">Grubhub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form 2: Table Reservation -->
+        <div class="form-box reveal-on-scroll">
+          <h3 class="form-box-title">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-caramel-accent)" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            Reserve a Table
+          </h3>
+
+          <form id="reservation-form">
+            <div class="form-group">
+              <label class="form-label" for="res-name">Reservation Name</label>
+              <input type="text" id="res-name" class="form-control" placeholder="e.g. David Miller" required>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label class="form-label" for="res-date">Date</label>
+                <input type="date" id="res-date" class="form-control" value="2026-08-16" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="res-time">Time Slot</label>
+                <input type="time" id="res-time" class="form-control" value="14:00" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="res-guests">Number of Guests</label>
+              <select id="res-guests" class="form-control" required>
+                <option value="1">1 Person (Quiet Work Spot)</option>
+                <option value="2" selected>2 People (Coffee Date)</option>
+                <option value="4">3–4 People (Small Gathering)</option>
+                <option value="6">5–8 People (Group Meeting)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="res-notes">Seating Request (Optional)</label>
+              <input type="text" id="res-notes" class="form-control" placeholder="e.g. Window armchair, quiet corner, laptop plug">
+            </div>
+
+            <button type="submit" class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">Confirm Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. EVENTS & COMMUNITY SECTION -->
+  <section id="events" class="events section-padding">
+    <div class="container">
+      <div class="text-center reveal-on-scroll">
+        <span class="section-tagline">Gather & Connect</span>
+        <h2 class="section-title">Events & Community Hub</h2>
+        <p class="section-subtitle">
+          We believe cafés are the heart of neighborhood culture. Join us for live music, local art displays, and book clubs.
+        </p>
+      </div>
+
+      <div class="events-grid">
+        <!-- Event 1 -->
+        <div class="event-card reveal-on-scroll">
+          <div class="event-img-wrapper">
+            <div class="event-date-badge">
+              <div class="day">18</div>
+              <div class="month">AUG</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Acoustic Open Mic Night">
+          </div>
+          <div class="event-body">
+            <h3 class="event-title">Acoustic Open Mic Night</h3>
+            <div class="event-time">⏱ Thursday | 6:30 PM – 9:00 PM</div>
+            <p class="event-desc">
+              Local musicians, poets, and acoustic artists gather under warm string lights. Free drip coffee for performers!
+            </p>
+            <button class="btn btn-sm btn-primary" onclick="showToast('RSVP saved for Open Mic Night! We look forward to seeing you.')">RSVP Spot</button>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="event-card reveal-on-scroll">
+          <div class="event-img-wrapper">
+            <div class="event-date-badge">
+              <div class="day">24</div>
+              <div class="month">AUG</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&q=80" alt="Artisan Latte Art Workshop">
+          </div>
+          <div class="event-body">
+            <h3 class="event-title">Latte Art Workshop</h3>
+            <div class="event-time">⏱ Tuesday | 10:00 AM – 12:00 PM</div>
+            <p class="event-desc">
+              Learn micro-foaming milk techniques and pour rosettes with Lead Barista Maya. Includes take-home coffee bag!
+            </p>
+            <button class="btn btn-sm btn-primary" onclick="showToast('RSVP saved for Latte Art Workshop!')">RSVP Spot</button>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="event-card reveal-on-scroll">
+          <div class="event-img-wrapper">
+            <div class="event-date-badge">
+              <div class="day">29</div>
+              <div class="month">AUG</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=80" alt="Sunday Neighborhood Book Club">
+          </div>
+          <div class="event-body">
+            <h3 class="event-title">Sunday Cozy Book Club</h3>
+            <div class="event-time">⏱ Sunday | 3:00 PM – 5:00 PM</div>
+            <p class="event-desc">
+              This month's read: "The Artisan Roaster". Grab a warm chai or mocha and dive into lively literature conversations.
+            </p>
+            <button class="btn btn-sm btn-primary" onclick="showToast('RSVP saved for Book Club!')">RSVP Spot</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. GALLERY SECTION -->
+  <section id="gallery" class="gallery section-padding">
+    <div class="container">
+      <div class="text-center reveal-on-scroll">
+        <span class="section-tagline">Visual Vibe</span>
+        <h2 class="section-title">Café Moments & Latte Art</h2>
+        <p class="section-subtitle">
+          Take a peek into our warm interiors, freshly baked pastries, and everyday customer smiles.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal-on-scroll">
+          <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&q=80" alt="Handcrafted Latte Art Rosetta">
+          <div class="gallery-overlay">
+            <h4>Masterful Latte Art</h4>
+            <p>Every cup poured with love</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal-on-scroll">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Fresh Baked Pastries Display">
+          <div class="gallery-overlay">
+            <h4>Morning Bakery Display</h4>
+            <p>Baked fresh from scratch daily</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal-on-scroll">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Cozy Seating & Bookshelves">
+          <div class="gallery-overlay">
+            <h4>Warm Reading Corner</h4>
+            <p>Your ideal study & work sanctuary</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal-on-scroll">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Plush Armchair Reading Spot">
+          <div class="gallery-overlay">
+            <h4>Cozy Fireside Nook</h4>
+            <p>Comfortable armchairs & warm lights</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal-on-scroll">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Community Acoustic Gathering">
+          <div class="gallery-overlay">
+            <h4>Community Open Mic</h4>
+            <p>Local acoustic musicians every Thursday</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal-on-scroll">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80" alt="Signature Coffee Beans">
+          <div class="gallery-overlay">
+            <h4>Fresh Micro-Roast</h4>
+            <p>Single origin beans ground to order</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. TESTIMONIALS SECTION -->
+  <section id="testimonials" class="testimonials section-padding">
+    <div class="container">
+      <div class="text-center reveal-on-scroll">
+        <span class="section-tagline" style="color: var(--color-crema-gold);">Customer Love</span>
+        <h2 class="section-title">What Our Regulars Say</h2>
+        <p class="section-subtitle" style="color: var(--color-oat-beige);">
+          ⭐ Rated 4.9/5 stars across Google & Yelp with over 450+ verified community reviews.
+        </p>
+      </div>
+
+      <div class="testimonials-wrapper reveal-on-scroll">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <div class="quote-text">
+            "Cozy Blend is my sacred morning spot! The Cozy Caramel Latte is unreal, and the warm wooden interior makes working or reading feel so peaceful."
+          </div>
+          <div class="author-info">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Elena Rostova" class="author-avatar">
+            <div class="author-details">
+              <h4>Elena Rostova</h4>
+              <p>Regular customer since 2022</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CONTACT & MAP SECTION -->
+  <section id="contact" class="contact section-padding">
+    <div class="container">
+      <div class="text-center reveal-on-scroll">
+        <span class="section-tagline">We'd Love To See You</span>
+        <h2 class="section-title">Contact & Location</h2>
+        <p class="section-subtitle">
+          Have a question about our coffee beans, catering, or venue bookings? Send us a message!
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Information -->
+        <div class="contact-info-box reveal-on-scroll">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-text">
+              <h4>Our Location</h4>
+              <p>142 Maplewood Avenue, Artisan District, Suite 100</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">⏰</div>
+            <div class="info-text">
+              <h4>Café Hours</h4>
+              <p>Monday – Friday: 7:00 AM – 8:00 PM</p>
+              <p>Saturday – Sunday: 8:00 AM – 9:00 PM</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-text">
+              <h4>Phone & Email</h4>
+              <p>Phone: (555) 382-2699</p>
+              <p>Email: hello@cozyblendcafe.com</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.5 5H18V0h-3.808C10.592 0 9 1.583 9 4.615V8z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="TikTok">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.97v7.54c.01 2.13-.67 4.26-2.1 5.86-1.57 1.76-3.9 2.62-6.26 2.51-2.35-.11-4.57-1.19-5.99-3.05-1.42-1.87-1.92-4.32-1.39-6.6.53-2.28 2.11-4.18 4.24-5.08 1.25-.53 2.62-.75 3.98-.64v4.08c-.75-.08-1.52.07-2.18.44-.73.41-1.25 1.1-1.42 1.91-.18.82.02 1.69.53 2.34.52.66 1.34 1.05 2.17 1.06 1.06.01 2.06-.52 2.57-1.46.35-.64.49-1.38.48-2.12V.02z"/></svg>
+            </a>
+          </div>
+
+          <!-- Styled Map Location Frame -->
+          <div class="map-card">
+            <div style="text-align: center; padding: 1.5rem;">
+              <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📍</div>
+              <h4 style="font-family: var(--font-heading); color: var(--color-espresso-dark);">142 Maplewood Avenue</h4>
+              <p style="font-size: 0.875rem; color: var(--color-text-muted);">Artisan District, Suite 100</p>
+              <button class="btn btn-sm btn-primary" style="margin-top: 1rem;" onclick="showToast('Opening Google Maps Directions...')">Open in Maps</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Inquiry Form -->
+        <div class="form-box reveal-on-scroll">
+          <h3 class="form-box-title">Send Us a Message</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" class="form-control" placeholder="e.g. Jessica Taylor" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="jessica@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-subject">Subject</label>
+              <select id="contact-subject" class="form-control">
+                <option value="general">General Inquiry</option>
+                <option value="catering">Catering & Event Booking</option>
+                <option value="beans">Coffee Bean Wholesale</option>
+                <option value="feedback">Feedback & Praise</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Your Message</label>
+              <textarea id="contact-message" class="form-control" placeholder="How can we help you?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>☕ Cozy Blend Café</h3>
+          <p>
+            Where comfort meets flavor. Serving micro-batch roasted espresso, artisanal tea infusions, and fresh bakery pastries in a warm community setting.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Our Story</a></li>
+            <li><a href="#menu">Handcrafted Menu</a></li>
+            <li><a href="#order">Order & Reserve</a></li>
+            <li><a href="#events">Community Events</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul class="footer-links">
+            <li>142 Maplewood Ave</li>
+            <li>Artisan District</li>
+            <li>Mon-Fri: 7am - 8pm</li>
+            <li>Sat-Sun: 8am - 9pm</li>
+            <li>(555) 382-2699</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Join The Coffee Club</h4>
+          <p style="font-size: 0.875rem; margin-bottom: 1rem; color: var(--color-text-light);">
+            Subscribe for weekly roast updates, secret menu releases & event invites.
+          </p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Welcome to the Cozy Coffee Club! Check your inbox.');">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cozy Blend Café. All rights reserved. Crafted with warmth & care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
